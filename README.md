@@ -1,2 +1,2 @@
 # aula_vanessinha-teste
-carlos ta aqui!!
+Iniciando a organização e estrutura do TCC.
